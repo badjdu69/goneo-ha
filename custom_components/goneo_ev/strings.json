@@ -1,0 +1,43 @@
+{
+  "title": "Goneo EV Charger",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Goneo EV Charger",
+        "description": "Enter the token captured from the Goneo app and the charger pile ID.",
+        "data": {
+          "name": "Name",
+          "token": "Token",
+          "pile_id": "Pile ID",
+          "base_url": "API base URL"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to Goneo",
+      "invalid_auth": "Invalid or expired token",
+      "charger_not_found": "Charger not found for this pile ID"
+    },
+    "abort": {
+      "already_configured": "This charger is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Goneo options",
+        "data": {
+          "scan_interval": "Polling interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "charge": {"name": "Charge"}
+    },
+    "number": {
+      "current": {"name": "Selected current"}
+    }
+  }
+}

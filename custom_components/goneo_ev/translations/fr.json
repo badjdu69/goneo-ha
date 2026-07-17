@@ -1,0 +1,43 @@
+{
+  "title": "Borne Goneo EV",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connecter la borne Goneo",
+        "description": "Saisis le token récupéré dans l’application Goneo et l’identifiant pile_id de la borne.",
+        "data": {
+          "name": "Nom",
+          "token": "Token",
+          "pile_id": "Pile ID",
+          "base_url": "Adresse de l’API"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre Goneo",
+      "invalid_auth": "Token invalide ou expiré",
+      "charger_not_found": "Borne introuvable pour ce pile_id"
+    },
+    "abort": {
+      "already_configured": "Cette borne est déjà configurée"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options Goneo",
+        "data": {
+          "scan_interval": "Intervalle d’actualisation (secondes)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "charge": {"name": "Charge"}
+    },
+    "number": {
+      "current": {"name": "Intensité sélectionnée"}
+    }
+  }
+}
