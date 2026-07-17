@@ -1,19 +1,15 @@
-# Goneo EV Charger — intégration Home Assistant (prototype)
+# Goneo EV Charger — Home Assistant
 
-## Installation
-1. Décompresse le ZIP.
-2. Copie `custom_components/goneo_ev` dans `/config/custom_components/goneo_ev`.
-3. Redémarre Home Assistant.
-4. Paramètres → Appareils et services → Ajouter une intégration → **Goneo EV Charger**.
-5. Renseigne le token capturé dans HTTP Toolkit et ton `pile_id`.
+Version 0.2.0
 
-## Fonctions
-- Démarrer la charge avec l’intensité choisie (6 à 32 A)
-- Arrêter la charge
-- Lire les mesures de la borne
-- Lire le SOC configuré dans l’application
+## Correction principale
 
-## Important
-- Le token est un secret et peut expirer.
-- Pour changer l’intensité en cours de charge : arrêter, changer le curseur, puis redémarrer.
-- Les unités de `charge_kw`, `charge_kwh` et `meter_kwh` ne sont pas encore confirmées : elles sont exposées en valeurs brutes.
+Cette version évite que toutes les entités passent à **Indisponible** lorsque l’API Goneo répond temporairement `没有数据` (« aucune donnée »), notamment juste après un démarrage ou un arrêt de charge.
+
+## Installation / mise à jour
+
+Remplace les fichiers du dépôt GitHub par ceux de cette archive, puis dans HACS :
+
+1. Ouvre **Goneo EV Charger**
+2. Clique sur **Mettre à jour**
+3. Redémarre Home Assistant

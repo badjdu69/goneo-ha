@@ -1,6 +1,8 @@
 {
   "name": "Goneo EV Charger",
-  "content_in_root": false,
   "render_readme": true,
-  "homeassistant": "2024.6.0"
+  "domains": [
+    "goneo_ev"
+  ],
+  "homeassistant": "2024.1.0"
 }
